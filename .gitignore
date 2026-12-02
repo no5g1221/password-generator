@@ -1,0 +1,15 @@
+# 依存パッケージとビルド成果物
+node_modules/
+dist/
+
+# Vercel ローカル設定
+.vercel
+
+# 環境変数ファイル
+.env
+.env.*.local
+
+# ログ・OS生成ファイル
+npm-debug.log*
+.DS_Store
+Thumbs.db

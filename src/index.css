@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* モバイル片手操作向けにツマミを大きくしたレンジスライダーのカスタムスタイル */
+input[type="range"].passforge-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].passforge-slider:focus {
+  outline: none;
+}
+
+/* WebKit系ブラウザ用トラック */
+input[type="range"].passforge-slider::-webkit-slider-runnable-track {
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: #1e293b;
+}
+
+/* WebKit系ブラウザ用ツマミ（指で掴みやすい28px） */
+input[type="range"].passforge-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1.75rem;
+  width: 1.75rem;
+  margin-top: -0.625rem;
+  border-radius: 9999px;
+  background-color: #10b981;
+  border: 3px solid #020617;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].passforge-slider:active::-webkit-slider-thumb {
+  transform: scale(1.08);
+  background-color: #34d399;
+}
+
+input[type="range"].passforge-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.45);
+}
+
+/* Firefox用トラック */
+input[type="range"].passforge-slider::-moz-range-track {
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: #1e293b;
+}
+
+/* Firefox用ツマミ */
+input[type="range"].passforge-slider::-moz-range-thumb {
+  height: 1.75rem;
+  width: 1.75rem;
+  border-radius: 9999px;
+  background-color: #10b981;
+  border: 3px solid #020617;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.35);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].passforge-slider:active::-moz-range-thumb {
+  transform: scale(1.08);
+  background-color: #34d399;
+}
+
+input[type="range"].passforge-slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.45);
+}
